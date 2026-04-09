@@ -1,0 +1,3 @@
+Server Name canvas-Ims-mcp URL mcp.illinihunt.org/mcp Enabled CUSTOM HEADERS CANVAS_API_TOKEN 21066~89x3MNwZT7CWTNfuFZeNLEPHKrVL2697xa2xnvGVPZaP6wZAQzUF3YUVUcD67hWB CANVAS_BASE_URL https://canvas.odu.edu
+pdfspark https://pdfspark.dev/mcp
+DeepWiki https://mcp.deepwiki.com/mcp
